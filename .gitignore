@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.barex.zip
+.DS_Store

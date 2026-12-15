@@ -1,0 +1,32 @@
+.crc-panel {
+  padding: 16px;
+  font-family: var(--theia-ui-font-family, system-ui, sans-serif);
+}
+
+.crc-panel h3 {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.crc-panel input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.crc-out {
+  margin: 10px 0;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.crc-panel button {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #007acc;
+  background: #007acc;
+  color: #fff;
+  cursor: pointer;
+}

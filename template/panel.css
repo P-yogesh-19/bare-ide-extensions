@@ -1,0 +1,33 @@
+.bare-ext-panel {
+  padding: 16px;
+  font-family: var(--theia-ui-font-family, system-ui, sans-serif);
+  color: var(--theia-foreground, #2c2821);
+}
+
+.bare-ext-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bare-ext-meta {
+  margin: 4px 0;
+  font-size: 12px;
+  opacity: 0.88;
+}
+
+.bare-ext-btn {
+  margin-top: 12px;
+  padding: 6px 12px;
+  border: 1px solid #007acc;
+  border-radius: 4px;
+  background: #007acc;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bare-ext-btn:hover {
+  background: #0062a3;
+}

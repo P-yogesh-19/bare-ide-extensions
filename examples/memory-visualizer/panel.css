@@ -1,0 +1,43 @@
+.mem-panel {
+  padding: 16px;
+  font-family: var(--theia-ui-font-family, system-ui, sans-serif);
+}
+
+.mem-panel h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.mem-row {
+  margin-bottom: 12px;
+}
+
+.mem-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.mem-bar {
+  height: 10px;
+  border-radius: 5px;
+  background: rgba(128, 128, 128, 0.22);
+  overflow: hidden;
+}
+
+.mem-fill {
+  height: 100%;
+  width: 0%;
+  background: #007acc;
+  transition: width 0.25s ease;
+}
+
+.mem-fill.ram {
+  background: #22c55e;
+}
+
+.mem-status {
+  font-size: 12px;
+  opacity: 0.8;
+}

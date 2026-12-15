@@ -1,0 +1,28 @@
+{
+  "id": "hello-bare-extension",
+  "name": "Hello Bare-IDE Extension",
+  "version": "1.0.0",
+  "publisher": "Your Name",
+  "shortDescription": "Starter Bare-IDE extension template with board & compile hooks.",
+  "description": "A clean starter extension for Bare-IDE. Customize bare-extension.json, icon.svg, index.js, and panel.css to build your own hardware tool.",
+  "icon": "icon.svg",
+  "entry": "index.js",
+  "styles": "panel.css",
+  "features": [
+    "Reacts to selected board changes in real time",
+    "Listens for FastBuild / Arduino CLI compile results",
+    "Includes ready-to-use panel UI and clipboard actions"
+  ],
+  "supportedBoards": [
+    "Arduino Uno",
+    "Arduino Nano",
+    "Arduino Mega 2560",
+    "ESP32 Dev Module",
+    "ESP8266 NodeMCU"
+  ],
+  "permissions": [
+    "Read selected board configuration",
+    "Clipboard write"
+  ],
+  "openCommandId": "bare.ext.hello-bare-extension.open"
+}

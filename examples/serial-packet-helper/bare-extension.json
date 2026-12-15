@@ -1,0 +1,26 @@
+{
+  "id": "serial-packet-helper",
+  "name": "Serial Packet & CRC Helper",
+  "version": "1.0.0",
+  "publisher": "Bare-IDE Community",
+  "shortDescription": "Compute CRC-8/CRC-16 checksums and UART frame timings for Arduino & ESP32.",
+  "description": "Utility panel for embedded serial protocols. Enter hex bytes to calculate Modbus CRC-16 or Dallas/Maxim CRC-8 and copy ready-to-paste C arrays.",
+  "icon": "icon.svg",
+  "entry": "index.js",
+  "styles": "panel.css",
+  "features": [
+    "Hex byte parser with live CRC-8 and Modbus CRC-16",
+    "One-click C byte array generator",
+    "UART frame duration estimator by baud rate"
+  ],
+  "supportedBoards": [
+    "Arduino Uno",
+    "Arduino Mega 2560",
+    "ESP32 Dev Module",
+    "ESP8266 NodeMCU"
+  ],
+  "permissions": [
+    "Clipboard write"
+  ],
+  "openCommandId": "bare.ext.serial-packet-helper.open"
+}

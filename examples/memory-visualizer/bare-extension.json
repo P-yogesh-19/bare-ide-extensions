@@ -1,0 +1,28 @@
+{
+  "id": "memory-visualizer",
+  "name": "Memory & Flash Visualizer",
+  "version": "1.0.0",
+  "publisher": "Bare-IDE Labs",
+  "shortDescription": "Visual Flash & SRAM usage breakdown after every compile.",
+  "description": "Displays live Flash and SRAM progress bars after every compilation with early overflow warnings and per-board memory limits.",
+  "icon": "icon.svg",
+  "entry": "index.js",
+  "styles": "panel.css",
+  "features": [
+    "Flash & SRAM percentage bars per build",
+    "Early overflow warning above 85% usage",
+    "Automatic updates after every Bare-IDE compile"
+  ],
+  "supportedBoards": [
+    "Arduino Uno",
+    "Arduino Nano",
+    "Arduino Mega 2560",
+    "ESP32 Dev Module",
+    "ESP8266 NodeMCU"
+  ],
+  "permissions": [
+    "Read selected board configuration",
+    "Read compile memory report"
+  ],
+  "openCommandId": "bare.ext.memory-visualizer.open"
+}
